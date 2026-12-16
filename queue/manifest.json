@@ -1,95 +1,98 @@
 [
-  {
-    "id": "2026-12-02-insurance-premium-tax-credit-2026"
-  },
-  {
-    "id": "2026-12-03-donation-tax-credit-2026"
-  },
-  {
-    "id": "2026-12-04-jeonse-loan-repayment-deduction-2026"
-  },
-  {
-    "id": "2026-12-05-dependent-basic-deduction-2026"
-  },
-  {
-    "id": "2026-12-06-energy-voucher-2026"
-  },
-  {
-    "id": "2026-12-07-car-tax-annual-prepayment-2027"
-  },
-  {
-    "id": "2026-12-08-median-income-2027"
-  },
-  {
-    "id": "2026-12-09-sme-employee-income-tax-reduction-2026"
-  },
-  {
-    "id": "2026-12-10-child-tax-credit-2026"
-  },
-  {
-    "id": "2026-12-11-mid-year-resignation-tax-settlement-2026"
-  },
-  {
-    "id": "2026-12-12-standard-tax-credit-2026"
-  },
-  {
-    "id": "2026-12-13-mortgage-interest-deduction-2026"
-  },
-  {
-    "id": "2026-12-14-dual-income-couple-year-end-tax-2026"
-  },
-  {
-    "id": "2026-12-15-four-major-insurance-2027"
-  },
-  {
-    "id": "2026-12-15-upgrade-irp-tax-credit-2026"
-  },
-  {
-    "id": "2026-12-15-upgrade-hometown-love-donation-tax-credit-2026"
-  },
-  {
-    "id": "2026-12-15-upgrade-education-tax-credit-2026"
-  },
-  {
-    "id": "2026-12-15-upgrade-medical-expense-tax-credit-2026"
-  },
-  {
-    "id": "2026-12-15-upgrade2-irp-tax-credit-2026"
-  },
-  {
-    "id": "2026-12-15-upgrade-monthly-rent-tax-credit-2026"
-  },
-  {
-    "id": "2026-12-16-disabled-year-end-tax-2026"
-  },
-  {
-    "id": "2026-12-16-upgrade-housing-subscription-savings-deduction-2026"
-  },
-  {
-    "id": "upgrade-credit-card-income-deduction-2026"
-  },
-  {
-    "id": "upgrade2-credit-card-income-deduction-2026"
-  },
-  {
-    "id": "upgrade-year-end-tax-settlement-2026-guide"
-  },
-  {
-    "id": "upgrade-child-tax-credit-2026"
-  },
-  {
-    "id": "upgrade-vat-preliminary-return-2026"
-  },
-  {
-    "id": "upgrade-annual-leave-allowance-2026"
-  },
-  {
-    "id": "upgrade-severance-interim-settlement-2026"
-  },
-  {
-    "id": "upgrade-minimum-wage-2027"
-  },
-  {
-    "id": "upgrade-national-pension-catchup-2026"
-  }
+ {
+  "id": "2026-12-02-insurance-premium-tax-credit-2026"
+ },
+ {
+  "id": "2026-12-03-donation-tax-credit-2026"
+ },
+ {
+  "id": "2026-12-04-jeonse-loan-repayment-deduction-2026"
+ },
+ {
+  "id": "2026-12-05-dependent-basic-deduction-2026"
+ },
+ {
+  "id": "2026-12-06-energy-voucher-2026"
+ },
+ {
+  "id": "2026-12-07-car-tax-annual-prepayment-2027"
+ },
+ {
+  "id": "2026-12-08-median-income-2027"
+ },
+ {
+  "id": "2026-12-09-sme-employee-income-tax-reduction-2026"
+ },
+ {
+  "id": "2026-12-10-child-tax-credit-2026"
+ },
+ {
+  "id": "2026-12-11-mid-year-resignation-tax-settlement-2026"
+ },
+ {
+  "id": "2026-12-12-standard-tax-credit-2026"
+ },
+ {
+  "id": "2026-12-13-mortgage-interest-deduction-2026"
+ },
+ {
+  "id": "2026-12-14-dual-income-couple-year-end-tax-2026"
+ },
+ {
+  "id": "2026-12-15-four-major-insurance-2027"
+ },
+ {
+  "id": "2026-12-15-upgrade-irp-tax-credit-2026"
+ },
+ {
+  "id": "2026-12-15-upgrade-hometown-love-donation-tax-credit-2026"
+ },
+ {
+  "id": "2026-12-15-upgrade-education-tax-credit-2026"
+ },
+ {
+  "id": "2026-12-15-upgrade-medical-expense-tax-credit-2026"
+ },
+ {
+  "id": "2026-12-15-upgrade2-irp-tax-credit-2026"
+ },
+ {
+  "id": "2026-12-15-upgrade-monthly-rent-tax-credit-2026"
+ },
+ {
+  "id": "2026-12-16-disabled-year-end-tax-2026"
+ },
+ {
+  "id": "2026-12-16-upgrade-housing-subscription-savings-deduction-2026"
+ },
+ {
+  "id": "upgrade-credit-card-income-deduction-2026"
+ },
+ {
+  "id": "upgrade2-credit-card-income-deduction-2026"
+ },
+ {
+  "id": "upgrade-year-end-tax-settlement-2026-guide"
+ },
+ {
+  "id": "upgrade-child-tax-credit-2026"
+ },
+ {
+  "id": "upgrade-vat-preliminary-return-2026"
+ },
+ {
+  "id": "upgrade-annual-leave-allowance-2026"
+ },
+ {
+  "id": "upgrade-severance-interim-settlement-2026"
+ },
+ {
+  "id": "upgrade-minimum-wage-2027"
+ },
+ {
+  "id": "upgrade-national-pension-catchup-2026"
+ },
+ {
+  "id": "upgrade-driver-license-renewal-2026"
+ }
 ]
