@@ -1,8 +1,5 @@
 [
  {
-  "id": "2026-12-03-donation-tax-credit-2026"
- },
- {
   "id": "2026-12-04-jeonse-loan-repayment-deduction-2026"
  },
  {
@@ -118,5 +115,8 @@
  },
  {
   "id": "upgrade-worker-calculators-2027"
+ },
+ {
+  "id": "upgrade-reduced-hours-childcare-2026"
  }
 ]
