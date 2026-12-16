@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:go.kr)",
+      "WebFetch(domain:*.go.kr)",
+      "WebFetch(domain:korea.kr)",
+      "WebFetch(domain:*.korea.kr)",
+      "WebFetch(domain:www.law.go.kr)",
+      "WebFetch(domain:www.nts.go.kr)",
+      "WebFetch(domain:www.easylaw.go.kr)",
+      "WebFetch(domain:www.korea.kr)",
+      "WebFetch(domain:m.korea.kr)",
+      "WebFetch(domain:or.kr)",
+      "WebFetch(domain:*.or.kr)",
+      "WebFetch(domain:www.khug.or.kr)",
+      "WebFetch(domain:www.nps.or.kr)",
+      "WebFetch(domain:www.nhis.or.kr)",
+      "WebFetch(domain:kosis.kr)",
+      "WebFetch(domain:*.kosis.kr)",
+      "WebFetch(domain:readclove.com)",
+      "WebFetch(domain:*.wikimedia.org)",
+      "WebFetch(domain:*.wikipedia.org)",
+      "WebFetch(domain:api.openverse.org)",
+      "WebFetch(domain:github.com)"
+    ]
+  }
+}
