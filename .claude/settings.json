@@ -2,6 +2,7 @@
   "permissions": {
     "allow": [
       "WebSearch",
+      "WebFetch",
       "WebFetch(domain:go.kr)",
       "WebFetch(domain:*.go.kr)",
       "WebFetch(domain:korea.kr)",
