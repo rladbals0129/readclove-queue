@@ -1,209 +1,212 @@
 [
- {
-  "id": "2026-12-05-dependent-basic-deduction-2026"
- },
- {
-  "id": "2026-12-06-energy-voucher-2026"
- },
- {
-  "id": "2026-12-07-car-tax-annual-prepayment-2027"
- },
- {
-  "id": "2026-12-08-median-income-2027"
- },
- {
-  "id": "2026-12-09-sme-employee-income-tax-reduction-2026"
- },
- {
-  "id": "2026-12-10-child-tax-credit-2026"
- },
- {
-  "id": "2026-12-11-mid-year-resignation-tax-settlement-2026"
- },
- {
-  "id": "2026-12-12-standard-tax-credit-2026"
- },
- {
-  "id": "2026-12-13-mortgage-interest-deduction-2026"
- },
- {
-  "id": "2026-12-14-dual-income-couple-year-end-tax-2026"
- },
- {
-  "id": "2026-12-15-four-major-insurance-2027"
- },
- {
-  "id": "2026-12-15-upgrade-irp-tax-credit-2026"
- },
- {
-  "id": "2026-12-15-upgrade-hometown-love-donation-tax-credit-2026"
- },
- {
-  "id": "2026-12-15-upgrade-education-tax-credit-2026"
- },
- {
-  "id": "2026-12-15-upgrade-medical-expense-tax-credit-2026"
- },
- {
-  "id": "2026-12-15-upgrade2-irp-tax-credit-2026"
- },
- {
-  "id": "2026-12-15-upgrade-monthly-rent-tax-credit-2026"
- },
- {
-  "id": "2026-12-16-disabled-year-end-tax-2026"
- },
- {
-  "id": "2026-12-16-upgrade-housing-subscription-savings-deduction-2026"
- },
- {
-  "id": "upgrade-credit-card-income-deduction-2026"
- },
- {
-  "id": "upgrade2-credit-card-income-deduction-2026"
- },
- {
-  "id": "upgrade-year-end-tax-settlement-2026-guide"
- },
- {
-  "id": "upgrade-child-tax-credit-2026"
- },
- {
-  "id": "upgrade-vat-preliminary-return-2026"
- },
- {
-  "id": "upgrade-annual-leave-allowance-2026"
- },
- {
-  "id": "upgrade-severance-interim-settlement-2026"
- },
- {
-  "id": "upgrade-minimum-wage-2027"
- },
- {
-  "id": "upgrade-national-pension-catchup-2026"
- },
- {
-  "id": "upgrade-driver-license-renewal-2026"
- },
- {
-  "id": "upgrade-interest-rate-cut-request-2026"
- },
- {
-  "id": "upgrade-hidden-financial-assets-2026"
- },
- {
-  "id": "upgrade-comprehensive-property-tax-2026"
- },
- {
-  "id": "upgrade-capital-gains-1home-exempt-2026"
- },
- {
-  "id": "upgrade-youth-tomorrow-savings-2026"
- },
- {
-  "id": "upgrade-telecom-bill-discount-apply-2026"
- },
- {
-  "id": "2026-12-17-parents-pension-dependent-deduction-2026"
- },
- {
-  "id": "upgrade-unemployment-benefit-calculation-2026"
- },
- {
-  "id": "upgrade-worker-calculators-2027"
- },
- {
-  "id": "upgrade-reduced-hours-childcare-2026"
- },
- {
-  "id": "upgrade-national-employment-support-2026"
- },
- {
-  "id": "upgrade-worker-living-stability-loan-2026"
- },
- {
-  "id": "upgrade-industrial-leave-pay-2026"
- },
- {
-  "id": "upgrade-industrial-accident-care-2026"
- },
- {
-  "id": "upgrade-remote-work-subsidy-2026"
- },
- {
-  "id": "upgrade-jeonse-fraud-support-window-2026"
- },
- {
-  "id": "upgrade-lh-youth-jeonse-rental-2026"
- },
- {
-  "id": "upgrade-housing-pension-monthly-payout-2026"
- },
- {
-  "id": "upgrade-mortgage-dsr-limit-2026"
- },
- {
-  "id": "upgrade-real-estate-brokerage-fee-cap-2026"
- },
- {
-  "id": "upgrade-lease-contract-report-2026"
- },
- {
-  "id": "upgrade-lease-renewal-claim-2026"
- },
- {
-  "id": "upgrade-tenant-repair-responsibility-2026"
- },
- {
-  "id": "upgrade-child-support-enforcement-2026"
- },
- {
-  "id": "upgrade-idolbom-service-2026"
- },
- {
-  "id": "upgrade-overseas-direct-list-clearance-150usd-2026"
- },
- {
-  "id": "upgrade-gym-refund-checklist-terms-2026"
- },
- {
-  "id": "upgrade-hallasan-baengnokdam-winter-reservation-2027"
- },
- {
-  "id": "upgrade3-credit-card-income-deduction-2026"
- },
- {
-  "id": "upgrade-monthly-rent-tax-credit-2026"
- },
- {
-  "id": "upgrade-irp-tax-credit-2026"
- },
- {
-  "id": "2026-12-18-retirement-income-tax-2026"
- },
- {
-  "id": "upgrade-medical-expense-tax-credit-2026"
- },
- {
-  "id": "upgrade-housing-subscription-savings-deduction-2026"
- },
- {
-  "id": "upgrade-education-tax-credit-2026"
- },
- {
-  "id": "upgrade-hometown-love-donation-tax-credit-2026"
- },
- {
-  "id": "upgrade-disabled-year-end-tax-2026"
- },
- {
-  "id": "upgrade-four-major-insurance-2027"
- },
- {
-  "id": "upgrade-dual-income-couple-year-end-tax-2026"
- },
- {
-  "id": "upgrade-mortgage-interest-deduction-2026"
- }
+  {
+    "id": "2026-12-05-dependent-basic-deduction-2026"
+  },
+  {
+    "id": "2026-12-06-energy-voucher-2026"
+  },
+  {
+    "id": "2026-12-07-car-tax-annual-prepayment-2027"
+  },
+  {
+    "id": "2026-12-08-median-income-2027"
+  },
+  {
+    "id": "2026-12-09-sme-employee-income-tax-reduction-2026"
+  },
+  {
+    "id": "2026-12-10-child-tax-credit-2026"
+  },
+  {
+    "id": "2026-12-11-mid-year-resignation-tax-settlement-2026"
+  },
+  {
+    "id": "2026-12-12-standard-tax-credit-2026"
+  },
+  {
+    "id": "2026-12-13-mortgage-interest-deduction-2026"
+  },
+  {
+    "id": "2026-12-14-dual-income-couple-year-end-tax-2026"
+  },
+  {
+    "id": "2026-12-15-four-major-insurance-2027"
+  },
+  {
+    "id": "2026-12-15-upgrade-irp-tax-credit-2026"
+  },
+  {
+    "id": "2026-12-15-upgrade-hometown-love-donation-tax-credit-2026"
+  },
+  {
+    "id": "2026-12-15-upgrade-education-tax-credit-2026"
+  },
+  {
+    "id": "2026-12-15-upgrade-medical-expense-tax-credit-2026"
+  },
+  {
+    "id": "2026-12-15-upgrade2-irp-tax-credit-2026"
+  },
+  {
+    "id": "2026-12-15-upgrade-monthly-rent-tax-credit-2026"
+  },
+  {
+    "id": "2026-12-16-disabled-year-end-tax-2026"
+  },
+  {
+    "id": "2026-12-16-upgrade-housing-subscription-savings-deduction-2026"
+  },
+  {
+    "id": "upgrade-credit-card-income-deduction-2026"
+  },
+  {
+    "id": "upgrade2-credit-card-income-deduction-2026"
+  },
+  {
+    "id": "upgrade-year-end-tax-settlement-2026-guide"
+  },
+  {
+    "id": "upgrade-child-tax-credit-2026"
+  },
+  {
+    "id": "upgrade-vat-preliminary-return-2026"
+  },
+  {
+    "id": "upgrade-annual-leave-allowance-2026"
+  },
+  {
+    "id": "upgrade-severance-interim-settlement-2026"
+  },
+  {
+    "id": "upgrade-minimum-wage-2027"
+  },
+  {
+    "id": "upgrade-national-pension-catchup-2026"
+  },
+  {
+    "id": "upgrade-driver-license-renewal-2026"
+  },
+  {
+    "id": "upgrade-interest-rate-cut-request-2026"
+  },
+  {
+    "id": "upgrade-hidden-financial-assets-2026"
+  },
+  {
+    "id": "upgrade-comprehensive-property-tax-2026"
+  },
+  {
+    "id": "upgrade-capital-gains-1home-exempt-2026"
+  },
+  {
+    "id": "upgrade-youth-tomorrow-savings-2026"
+  },
+  {
+    "id": "upgrade-telecom-bill-discount-apply-2026"
+  },
+  {
+    "id": "2026-12-17-parents-pension-dependent-deduction-2026"
+  },
+  {
+    "id": "upgrade-unemployment-benefit-calculation-2026"
+  },
+  {
+    "id": "upgrade-worker-calculators-2027"
+  },
+  {
+    "id": "upgrade-reduced-hours-childcare-2026"
+  },
+  {
+    "id": "upgrade-national-employment-support-2026"
+  },
+  {
+    "id": "upgrade-worker-living-stability-loan-2026"
+  },
+  {
+    "id": "upgrade-industrial-leave-pay-2026"
+  },
+  {
+    "id": "upgrade-industrial-accident-care-2026"
+  },
+  {
+    "id": "upgrade-remote-work-subsidy-2026"
+  },
+  {
+    "id": "upgrade-jeonse-fraud-support-window-2026"
+  },
+  {
+    "id": "upgrade-lh-youth-jeonse-rental-2026"
+  },
+  {
+    "id": "upgrade-housing-pension-monthly-payout-2026"
+  },
+  {
+    "id": "upgrade-mortgage-dsr-limit-2026"
+  },
+  {
+    "id": "upgrade-real-estate-brokerage-fee-cap-2026"
+  },
+  {
+    "id": "upgrade-lease-contract-report-2026"
+  },
+  {
+    "id": "upgrade-lease-renewal-claim-2026"
+  },
+  {
+    "id": "upgrade-tenant-repair-responsibility-2026"
+  },
+  {
+    "id": "upgrade-child-support-enforcement-2026"
+  },
+  {
+    "id": "upgrade-idolbom-service-2026"
+  },
+  {
+    "id": "upgrade-overseas-direct-list-clearance-150usd-2026"
+  },
+  {
+    "id": "upgrade-gym-refund-checklist-terms-2026"
+  },
+  {
+    "id": "upgrade-hallasan-baengnokdam-winter-reservation-2027"
+  },
+  {
+    "id": "upgrade3-credit-card-income-deduction-2026"
+  },
+  {
+    "id": "upgrade-monthly-rent-tax-credit-2026"
+  },
+  {
+    "id": "upgrade-irp-tax-credit-2026"
+  },
+  {
+    "id": "2026-12-18-retirement-income-tax-2026"
+  },
+  {
+    "id": "upgrade-medical-expense-tax-credit-2026"
+  },
+  {
+    "id": "upgrade-housing-subscription-savings-deduction-2026"
+  },
+  {
+    "id": "upgrade-education-tax-credit-2026"
+  },
+  {
+    "id": "upgrade-hometown-love-donation-tax-credit-2026"
+  },
+  {
+    "id": "upgrade-disabled-year-end-tax-2026"
+  },
+  {
+    "id": "upgrade-four-major-insurance-2027"
+  },
+  {
+    "id": "upgrade-dual-income-couple-year-end-tax-2026"
+  },
+  {
+    "id": "upgrade-mortgage-interest-deduction-2026"
+  },
+  {
+    "id": "upgrade-standard-tax-credit-2026"
+  }
 ]
