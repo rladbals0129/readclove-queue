@@ -1,8 +1,5 @@
 [
  {
-  "id": "2026-12-12-standard-tax-credit-2026"
- },
- {
   "id": "2026-12-13-mortgage-interest-deduction-2026"
  },
  {
@@ -238,5 +235,8 @@
  },
  {
   "id": "2026-12-25-fix-simplified-vat-return-2027"
+ },
+ {
+  "id": "2026-12-26-child-allowance-2027"
  }
 ]
