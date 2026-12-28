@@ -1,26 +1,5 @@
 [
  {
-  "id": "2026-12-15-four-major-insurance-2027"
- },
- {
-  "id": "2026-12-15-upgrade-irp-tax-credit-2026"
- },
- {
-  "id": "2026-12-15-upgrade-hometown-love-donation-tax-credit-2026"
- },
- {
-  "id": "2026-12-15-upgrade-education-tax-credit-2026"
- },
- {
-  "id": "2026-12-15-upgrade-medical-expense-tax-credit-2026"
- },
- {
-  "id": "2026-12-15-upgrade2-irp-tax-credit-2026"
- },
- {
-  "id": "2026-12-15-upgrade-monthly-rent-tax-credit-2026"
- },
- {
   "id": "2026-12-16-disabled-year-end-tax-2026"
  },
  {
@@ -274,5 +253,8 @@
  },
  {
   "id": "2026-12-28-year-end-tax-refund-date-2027"
+ },
+ {
+  "id": "2026-12-29-freelancer-withholding-tax-2027"
  }
 ]
