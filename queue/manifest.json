@@ -48,9 +48,6 @@
   "id": "upgrade-telecom-bill-discount-apply-2026"
  },
  {
-  "id": "2026-12-17-parents-pension-dependent-deduction-2026"
- },
- {
   "id": "upgrade-unemployment-benefit-calculation-2026"
  },
  {
@@ -256,5 +253,8 @@
  },
  {
   "id": "2026-12-31-union-dues-tax-credit-2026"
+ },
+ {
+  "id": "2027-01-01-national-pension-increase-2027"
  }
 ]
